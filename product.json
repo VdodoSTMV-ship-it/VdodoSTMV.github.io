@@ -1,0 +1,75 @@
+[
+    {
+        "id": 1,
+        "name": "Nike Precision 6 FlyEase",
+        "price": 300,
+        "image": "https://static.nike.com/a/images/t_default/04b987d8-a08f-48ef-a735-2d0c5c4a6bc2/NIKE+PRECISION+VI+FLYEASE.png"
+    },
+    {
+        "id": 2,
+        "name": "Nike Air Deldon 'Hoodie'",
+        "price": 220,
+        "image": "https://static.nike.com/a/images/t_default/d0e788b2-3cef-4bf3-b11a-f0683f0b1447/air-deldon-hoodie-basketball-shoes-L07kGx.png"
+    },
+    {
+        "id": 3,
+        "name": "Nike Air Max Impact 4",
+        "price": 250,
+        "image": "https://static.nike.com/a/images/t_default/f3b760d7-2c28-4801-bec6-12c32d7137b1/air-max-impact-4-basketball-shoes-CcJxBx.png"
+    }
+    ,
+    {
+        "id": 4,
+        "name": "Nike SG LeBron Witness 7",
+        "price": 320,
+        "image": "https://static.nike.com/a/images/t_default/e00cfd02-3979-4959-b5ba-051555f7f6c0/lebron-witness-7-older-basketball-shoes-bV8fWg.png"
+    },
+    {
+        "id": 5,
+        "name": "Nike GT Cut 2 Men's",
+        "price": 280,
+        "image": "https://static.nike.com/a/images/t_default/37bfd1e0-6080-4a83-b092-2f33891548b8/gt-cut-2-basketball-shoes-KDW90P.png"
+    },
+    {
+        "id": 6,
+        "name": "Nike Elevate 3",
+        "price": 230,
+        "image":"https://static.nike.com/a/images/t_default/cb4cb0a3-298c-49c1-b0e4-0fe7a0e8507d/elevate-3-basketball-shoes-QT43Gj.png"
+    },
+    {
+        "id": 7,
+        "name": "Nike Air Force 1",
+        "price": 260,
+        "image":"https://static.nike.com/a/images/t_default/fdded470-0ac5-4bd7-b41b-1bb63e161438/custom-nike-air-force-1-mid-by-you-shoes.png"
+    },
+    {
+        "id": 8,
+        "name": "Nike Air Jondan One Take 4 ",
+        "price": 190,
+        "image":"https://static.nike.com/a/images/t_default/6179b7e9-3509-4b20-a06a-1c6828269595/jordan-one-take-4-pf-shoes-cdsVn1.png"
+    },
+    {
+        "id": 9,
+        "name": "Nike SB Pogo Skate",
+        "price": 235,
+        "image":"https://static.nike.com/a/images/t_default/3c999c55-2e5f-42ba-b0ff-9e7742fc3975/sb-pogo-skate-shoes-MpL6DC.png"
+    },
+    {
+        "id": 10,
+        "name": "Nike Waffle Debut Women's",
+        "price": 150,
+        "image":"https://static.nike.com/a/images/t_default/9f6166c8-60ed-46e7-b397-291d66ea9e16/waffle-debut-womens-shoes-5Rl1KL.png"
+    },
+    {
+        "id":11,
+        "name": "Nike Air Jodan 1",
+        "price": 180,
+        "image":"https://static.nike.com/a/images/t_default/ab1a2a85-f7bd-49d6-886b-72e366784e39/air-jordan-1-hi-flyease-shoes-94s2RV.png"
+    },
+    {
+        "id": 12,
+        "name": "Nike Air Force 1 Mid",
+        "price": 185,
+        "image":"https://static.nike.com/a/images/t_default/e47bddea-7a42-4925-8f36-b4364b6fa12c/custom-nike-air-force-1-mid-by-you-shoes.png"
+    }
+]
